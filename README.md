@@ -44,20 +44,31 @@ Arabic questions are supported: the agent rewrites them into English search quer
 
 A Gradio app with conversation memory, a course filter, a choice between Standard RAG and Agentic RAG, and expandable **Plan** and **Trace** panels that show what the agent decided at each step.
 
-| | |
-|---|---|
-| **A simple question, answered with numbered sources** | **A comparison table, every cell cited** |
-| ![simple](docs/1-simple-question-sources.png) | ![comparison](docs/2-comparison-table.png) |
-| **The plan and the execution trace** | **Table analysis + calculator** |
-| ![plan and trace](docs/3-plan-and-trace.png) | ![data and calculator](docs/4-data-and-calculator.png) |
+**1. A simple question: answer with numbered sources, then the agent's plan and execution trace**
 
-Same question, two modes (a cost calculation plus a definition). Both answers are correct; only the agentic one shows a plan, uses the calculator as a tool, and lists the calculation as a source.
+<img alt="Simple question with sources" src="https://github.com/user-attachments/assets/abca270d-db2a-4d21-b4fb-9d113303a600" width="420"> <img alt="Plan and trace for the simple question" src="https://github.com/user-attachments/assets/86302190-17bb-4715-9963-8be215090bfd" width="420">
 
-| Standard RAG | Agentic RAG |
-|---|---|
-| ![standard](docs/5-same-question-standard.png) | ![agentic](docs/6-same-question-agentic.png) |
+**2. A comparison question: a table where every cell is cited, then the plan (`compare` + `search_kb`) and trace**
 
-The table tool rounds numbers to two decimals, so the YOLO example shows 0.38 where the exact average is 0.376 (see Limitations).
+<img alt="Comparison table with citations" src="https://github.com/user-attachments/assets/84fbda86-3bb9-4b6f-b5fe-cf1c7466acf0" width="800">
+
+<img alt="Plan and trace for the comparison question" src="https://github.com/user-attachments/assets/c2264eef-b8ae-46b3-bb15-1002de0c85aa" width="800">
+
+**3. A multi-step data question: `analyze_data` then `calculator`**
+
+<img alt="Table analysis and calculator" src="https://github.com/user-attachments/assets/2229e036-3d8d-4705-9fc3-d30385638402" width="420">
+
+The table tool rounds numbers to two decimals, so this example shows 0.38 where the exact average is 0.376 (see Limitations).
+
+**4. Same question, two modes** (a cost calculation plus a definition). Both answers are correct; only the agentic one shows a plan, uses the calculator as a tool, and lists the calculation as a source.
+
+<table>
+<tr><th>Standard RAG</th><th>Agentic RAG</th></tr>
+<tr>
+<td><img alt="Standard RAG answer" src="https://github.com/user-attachments/assets/0f495f1e-c97f-4d23-82d4-bb8f05e6f42b" width="420"></td>
+<td><img alt="Agentic RAG answer" src="https://github.com/user-attachments/assets/fedcfd55-96a1-4194-9144-d2ab68d278e3" width="420"></td>
+</tr>
+</table>
 
 ## Standard RAG vs Agentic RAG in practice
 
