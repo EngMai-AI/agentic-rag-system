@@ -4,6 +4,9 @@ A knowledge assistant that **plans before it answers**. Given a complex question
 
 > Built as part of the Instant Software Solutions AI program (Sprint project: Agentic RAG).
 
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/185VZMM1fN1oLj7-4nQedQPdeTYLq1MDx?usp=sharing)
+
+
 ## Standard RAG vs Agentic RAG
 
 | | Standard RAG | Agentic RAG (this project) |
@@ -106,7 +109,7 @@ Caveats: one run per question, a small question set, an LLM judge from the same 
 
 ## How to run (Google Colab)
 
-1. Open `agentic_rag.ipynb` in Colab (it is the same notebook as in this repository).
+1. Open the notebook in Colab with the badge above, or upload `agentic_rag.ipynb` from this repository to Colab.
 2. Upload your documents as `data.zip` (one folder per course). The original course material is **not** included in this repository.
 3. Optional: upload a CSV (for example `per_class_test.csv`) to `/content/datasets/` for the `analyze_data` demos.
 4. In **Secrets** add `GEMINI_API_KEY` and/or `GROQ_API_KEY` (Notebook access ON). Never write keys in the code.
