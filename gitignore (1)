@@ -1,0 +1,18 @@
+# secrets
+.env
+*.key
+secrets*
+
+# course material and generated indexes (do not publish)
+data.zip
+_unzipped/
+chroma_db/
+chunks.json
+hf_space/
+hf_space_data.zip
+
+# runtime files
+eval_cache.json
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
